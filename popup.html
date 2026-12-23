@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 320px; margin: 0; padding: 12px; background: #0b0c0e; color: #eef0f3; font: 13px/1.5 -apple-system, BlinkMacSystemFont, Inter, sans-serif; }
+    .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .brand { font: 600 11px/1 ui-monospace, monospace; color: #d4b483; }
+    .seg { display: flex; background: #121418; border: 1px solid rgba(255,255,255,0.08); border-radius: 7px; padding: 2px; }
+    .seg button { border: 0; background: transparent; color: #8b93a1; font-size: 11px; padding: 5px 8px; border-radius: 5px; cursor: pointer; }
+    .seg button.active { background: #1c2028; color: #eef0f3; }
+    textarea { width: 100%; box-sizing: border-box; height: 92px; margin-bottom: 8px; padding: 8px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: #121418; color: #eef0f3; font: 13px/1.45 inherit; resize: vertical; }
+    .copy { width: 100%; border: 0; border-radius: 8px; padding: 9px; background: #d4b483; color: #111214; font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <span class="brand">UZ-ALIFBO</span>
+    <div class="seg">
+      <button id="toNew" class="active">Eski→Yangi</button>
+      <button id="toOld">Yangi→Eski</button>
+    </div>
+  </div>
+  <textarea id="src" placeholder="Matnni shu yerga qo‘ying..."></textarea>
+  <textarea id="dst" readonly placeholder="Natija..."></textarea>
+  <button id="copy" class="copy">Natijani nusxalash</button>
+  <script src="popup.js"></script>
+</body>
+</html>
